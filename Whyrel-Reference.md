@@ -1,0 +1,1 @@
+- Assign to a temp variable when dereferencing.
